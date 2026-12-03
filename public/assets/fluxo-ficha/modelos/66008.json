@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "stage": "Estilo",
+  "fields": {
+    "reference": "5C-66008A",
+    "relatedReference": "5C-66008B",
+    "description": "Conjunto listrado",
+    "section": "Criança MA",
+    "grade": "1500",
+    "sizes": "2-4-6-8-10-12",
+    "collection": "Coleção Verão 27/28",
+    "suggestedPrice": "189,95",
+    "preCostPrice": "",
+    "finalPrice": "",
+    "coordinate": "Est. Fem. Pop pônei",
+    "map": "Agosto",
+    "fabric": "Popeline listrada Industrial des. 3886/ L. Jeans, VAR: 0262",
+    "stylist": "Samara",
+    "designer": "Henrique",
+    "patternMaker": "",
+    "pilotMaker": "",
+    "construction": "- Conjunto em popeline listrada Industrial des. 3886/ L. Jeans, VAR: 0262,\n- bata como desenho, com decote arredondado e alça larga saindo do centro,\n- recorte na cintura com franzido e barra com bordado azul vazado do fundo, com cavalos e flores,\n- colocar as patas dos cavalos mais para dentro para dar menos detalhe, pois esta barra será cortada,\nacompanhando o bordado, como foto,\n- costas retas com elástico,\n- short com recorte nas laterais frente, com detalhe franzido",
+    "artwork": "- Conjunto em popeline listrada Industrial des. 3886/ L. Jeans, VAR: 0262,\n- bata com recorte na cintura com franzido e barra com bordado azul vazado do fundo, com cavalos e flores,\n- colocar as patas dos cavalos mais para dentro para dar menos detalhe, pois esta barra será cortada,\nacompanhando o bordado, como foto",
+    "theme": "Xadrez",
+    "backgroundColor1": "Azul",
+    "backgroundColor2": "",
+    "category": "Conjunto"
+  },
+  "colorParts": [
+    "Conjunto"
+  ],
+  "colors": [
+    {
+      "color": "Cores",
+      "quantity": "100%",
+      "values": [
+        "azul e branco — VAR: 0262"
+      ]
+    }
+  ],
+  "drawings": {
+    "layout": "two",
+    "front": "/assets/fluxo-ficha/modelos/66008-p1-im3.jpg",
+    "back": null
+  },
+  "photos": [
+    {
+      "src": "/assets/fluxo-ficha/modelos/66008-p2-im3.jpg",
+      "caption": "modelo bata"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66008-p2-im4.jpg",
+      "caption": "modelo bata"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66008-p2-im5.jpg",
+      "caption": "ideia do bordado na barra"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66008-p2-im6.jpg",
+      "caption": "modelo do short"
+    }
+  ],
+  "materials": [],
+  "measurements": [],
+  "productionNotes": ""
+}

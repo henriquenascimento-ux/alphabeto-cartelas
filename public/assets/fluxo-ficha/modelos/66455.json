@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stage": "Estilo",
+  "fields": {
+    "reference": "10F-66455",
+    "relatedReference": "",
+    "description": "Blusa com silk tom sobre tom",
+    "section": "Criança MA",
+    "grade": "1500",
+    "sizes": "2-4-6-8-10-12",
+    "collection": "Coleção Verão 27/28",
+    "suggestedPrice": "89,95",
+    "preCostPrice": "",
+    "finalPrice": "",
+    "coordinate": "Est. Fem. n.03 \"Sereiando por aí\"",
+    "map": "Outubro",
+    "fabric": "1/2 malha",
+    "stylist": "Karen",
+    "designer": "Henrique",
+    "patternMaker": "",
+    "pilotMaker": "",
+    "construction": "-Blusa em 1/2 malha na cor rosado;\n-modelo quadradinho no comprimento novo com mangas quadradas, gola de ribana na cor;\n-silk relevo será em tom sobre tom, de uma cena com coqueiro, ondinhas, sereias e elementos da estampa só\ncontornado como desenho;\n-silk será com traço imitando cordão aplicado.",
+    "artwork": "-silk relevo será em tom sobre tom como ideia da foto 1, de uma cena com coqueiro, ondinhas, sereias e\nelementos da estampa só contornado como desenho;\n-silk será com traço imitando cordão aplicado, como ideia da foto 2.",
+    "theme": "Sereia",
+    "backgroundColor1": "Rosa",
+    "backgroundColor2": "",
+    "category": "Camiseta m/c"
+  },
+  "colorParts": [
+    "Blusa"
+  ],
+  "colors": [
+    {
+      "color": "Cores",
+      "quantity": "100%",
+      "values": [
+        "rosado"
+      ]
+    }
+  ],
+  "drawings": {
+    "layout": "two",
+    "front": "/assets/fluxo-ficha/modelos/66455-p1-im3.jpg",
+    "back": null
+  },
+  "photos": [
+    {
+      "src": "/assets/fluxo-ficha/modelos/66455-p2-im3.jpg",
+      "caption": "Foto 1: Ideia do silk ser tom sobre tom com cena contornada"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66455-p2-im4.jpg",
+      "caption": "Foto 2: Ideia do traço ser cordão aplicado"
+    }
+  ],
+  "materials": [],
+  "measurements": [],
+  "productionNotes": ""
+}

@@ -1,0 +1,125 @@
+.ficha-orbit-slot {
+  width: 794px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform-origin: center center;
+}
+.ficha-orbit-current { position: relative; z-index: 20; opacity: 1; transform: none; }
+.ficha-orbit-previous, .ficha-orbit-next { position: absolute; top: 50%; left: 0; right: auto; z-index: 10; opacity: 1; }
+.ficha-orbit-previous { transform: translate(calc(-1 * var(--ficha-side-offset)), -50%) scale(var(--ficha-side-scale)); }
+.ficha-orbit-next { transform: translate(var(--ficha-side-offset), -50%) scale(var(--ficha-side-scale)); }
+.ficha-orbit-paper { box-shadow: 0 34px 60px -18px #0005, 0 8px 22px -12px #0003; }
+.ficha-orbit[data-ficha-moving=true] > .ficha-orbit-slot { will-change: transform, opacity; }
+.ficha-orbit[data-ficha-moving=true] > .ficha-orbit-current { pointer-events: none; }
+.ficha-orbit [data-ficha-ghost] { pointer-events: none; }
+
+@media (max-width: 639px) {
+  .ficha-editor-toolbar {
+    gap: 6px;
+    padding: 8px;
+  }
+  .ficha-toolbar-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) 32px;
+    grid-template-areas: "counter new delete" "copy process process";
+    gap: 4px;
+    width: 100%;
+  }
+  .ficha-toolbar-actions > button,
+  .ficha-toolbar-indicator {
+    min-width: 0;
+    min-height: 36px;
+    justify-content: center;
+    gap: 4px;
+    padding: 4px 6px;
+    font-size: 11px;
+    line-height: 1.2;
+  }
+  .ficha-toolbar-actions svg { flex-shrink: 0; }
+  .ficha-toolbar-indicator { grid-area: counter; white-space: nowrap; }
+  .ficha-toolbar-new { grid-area: new; }
+  .ficha-toolbar-copy { grid-area: copy; }
+  .ficha-toolbar-process { grid-area: process; }
+  .ficha-toolbar-delete { grid-area: delete; }
+  .ficha-toolbar-delete > span { display: none; }
+  .ficha-toolbar-view {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) 28px 34px 28px 28px;
+    gap: 4px 2px;
+    width: 100%;
+  }
+  .ficha-toolbar-view > button {
+    min-width: 0;
+    min-height: 36px;
+    margin: 0;
+    padding: 3px 4px;
+    font-size: 10.5px;
+    white-space: nowrap;
+  }
+  .ficha-toolbar-view > span { width: auto; font-size: 11px; }
+  .ficha-toolbar-exports {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    margin: 0;
+  }
+  .ficha-toolbar-exports > button {
+    min-width: 0;
+    min-height: 36px;
+    justify-content: center;
+    gap: 4px;
+    padding: 4px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+}
+
+/* The stacked editor must grow and scroll instead of sharing one screen's
+   remaining height between a full-height form and a collapsing preview. */
+@media (max-width: 1023px) {
+  .ficha-editor {
+    height: auto;
+    min-height: 100%;
+    overflow: visible;
+  }
+  .ficha-editor.is-fullscreen {
+    height: 100dvh;
+    min-height: 0;
+    overflow: auto;
+  }
+  .ficha-editor-split {
+    flex: none;
+    min-height: auto;
+    overflow: visible;
+  }
+  .ficha-editor-form {
+    order: 1;
+    height: auto;
+    overflow: visible;
+  }
+  .ficha-editor-stage {
+    order: 0;
+    flex: none;
+    height: clamp(360px, 70dvh, 700px);
+  }
+  .ficha-editor-stage > button:disabled { display: none; }
+}
+
+@media (max-width: 639px) {
+  .ficha-editor-stage {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: var(--ficha-mobile-aspect, 794 / 1123);
+  }
+  .ficha-editor-stage .ficha-orbit-previous,
+  .ficha-editor-stage .ficha-orbit-next,
+  .ficha-editor-stage [data-ficha-ghost] { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ficha-orbit-slot { transition: none; }
+}

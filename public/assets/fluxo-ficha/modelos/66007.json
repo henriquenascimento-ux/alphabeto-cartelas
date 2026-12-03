@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stage": "Estilo",
+  "fields": {
+    "reference": "5B-66007",
+    "relatedReference": "",
+    "description": "Vestido listrado",
+    "section": "Criança MA",
+    "grade": "1500",
+    "sizes": "2-4-6-8-10-12",
+    "collection": "Coleção Verão 27/28",
+    "suggestedPrice": "119,95",
+    "preCostPrice": "",
+    "finalPrice": "",
+    "coordinate": "Est. Fem. Pop pônei",
+    "map": "Agosto",
+    "fabric": "Popeline listrada Industrial des. 3886/ L. Jeans, VAR: 0262",
+    "stylist": "Samara",
+    "designer": "Henrique",
+    "patternMaker": "",
+    "pilotMaker": "",
+    "construction": "- Vestido em popeline listrada Industrial des. 3886/ L. Jeans, VAR: 0262,\n- modelo como desenho e foto com cintura baixa e com recorte em ondas,\n- alças com franzido,\n- bordado no peito com flores azuis e cavalinho da estampa, espelhados,\n- costas retas com abotoamento com botão de massa perolado na cor e cintura reta",
+    "artwork": "- Vestido em popeline listrada Industrial des. 3886/ L. Jeans, VAR: 0262,\n- bordado no peito com flores azuis e cavalinho da estampa, espelhados",
+    "theme": "Xadrez",
+    "backgroundColor1": "Azul",
+    "backgroundColor2": "",
+    "category": "Vestido"
+  },
+  "colorParts": [
+    "Vestido"
+  ],
+  "colors": [
+    {
+      "color": "Cores",
+      "quantity": "100%",
+      "values": [
+        "azul e branco — VAR: 0262"
+      ]
+    }
+  ],
+  "drawings": {
+    "layout": "two",
+    "front": "/assets/fluxo-ficha/modelos/66007-p1-im3.jpg",
+    "back": null
+  },
+  "photos": [
+    {
+      "src": "/assets/fluxo-ficha/modelos/66007-p2-im3.jpg",
+      "caption": "modelo"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66007-p2-im4.jpg",
+      "caption": "bordado flores espelhadas"
+    }
+  ],
+  "materials": [],
+  "measurements": [],
+  "productionNotes": ""
+}

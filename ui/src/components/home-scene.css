@@ -1,0 +1,90 @@
+/* Decoration follows exactly the existing background's viewport and crop. */
+.home-scene {
+  position: absolute;
+  inset: 4rem 0 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  contain: layout paint;
+}
+.home-scene-plane {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+}
+.home-scene-mobile-factory {
+  display: none;
+}
+.home-scene-sky {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  mask-image: url('/assets/home-scene/sky-mask.png?v=631d2590');
+  -webkit-mask-image: url('/assets/home-scene/sky-mask.png?v=631d2590');
+  mask-size: 100% 100%;
+  -webkit-mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+}
+.home-scene-cloud {
+  position: absolute;
+  left: 0;
+  transform: translate3d(var(--cloud-rest-x), 0, 0);
+  animation: home-scene-cloud-wind linear infinite;
+  will-change: transform;
+}
+.home-scene-cloud-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  animation: home-scene-cloud-breeze ease-in-out infinite;
+}
+.home-scene-fan {
+  position: absolute;
+  overflow: visible;
+}
+/* The outer affine frame is stationary. Only this normalized internal plane rotates. */
+.home-scene-fan-rotor {
+  transform-origin: 0px 0px;
+  transform-box: view-box;
+  animation: home-scene-fan-turn 10s linear infinite;
+  will-change: transform;
+}
+.home-scene[data-paused="true"] :is(.home-scene-cloud, .home-scene-cloud-art, .home-scene-fan-rotor) {
+  animation-play-state: paused;
+}
+@keyframes home-scene-fan-turn {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+/* Constant right-to-left speed. Both loop endpoints are fully outside the viewport. */
+@keyframes home-scene-cloud-wind {
+  0% { transform: translate3d(var(--cloud-from-x), 0, 0); }
+  50% { transform: translate3d(var(--cloud-middle-x), 0, 0); }
+  100% { transform: translate3d(var(--cloud-to-x), 0, 0); }
+}
+/* Small individual offsets cannot close the column spacing or reverse the wind. */
+@keyframes home-scene-cloud-breeze {
+  0%, 100% { transform: translate3d(-6px, 0, 0); }
+  25% { transform: translate3d(0, -2px, 0); }
+  50% { transform: translate3d(6px, 0, 0); }
+  75% { transform: translate3d(0, 2px, 0); }
+}
+@media (min-width: 768px) {
+  .home-scene { inset: 0 0 0 16rem; }
+}
+@media (max-width: 767px) {
+  .home-scene {
+    inset: 0;
+  }
+  .home-scene-mobile-factory {
+    display: block;
+    position: absolute;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-scene-cloud, .home-scene-cloud-art, .home-scene-fan-rotor { animation: none; will-change: auto; }
+}

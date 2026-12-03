@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "stage": "Estilo",
+  "fields": {
+    "reference": "5B-66425",
+    "relatedReference": "",
+    "description": "-camisola manga de babados",
+    "section": "Criança MA",
+    "grade": "700",
+    "sizes": "P-M-G-GG",
+    "collection": "Coleção Verão 27/28",
+    "suggestedPrice": "149,95",
+    "preCostPrice": "",
+    "finalPrice": "",
+    "coordinate": "café da manhã",
+    "map": "Outubro",
+    "fabric": "-1/2 malha",
+    "stylist": "Ana",
+    "designer": "Henrique",
+    "patternMaker": "",
+    "pilotMaker": "",
+    "construction": "-camisola em 12 malha, modelo ombro caído e babado na manga, como na referencia;",
+    "artwork": "-Silk em metal color;\n-Ideia de itens de café manhã apenas contonado na cor:; tomate v20/21;\n-Itens ideia como na refencia;",
+    "theme": "Comida",
+    "backgroundColor1": "Rosa",
+    "backgroundColor2": "Vermelho",
+    "category": "Pijama"
+  },
+  "colorParts": [
+    "Camisola",
+    "Debrum e manga"
+  ],
+  "colors": [
+    {
+      "color": "Cores",
+      "quantity": "100%",
+      "values": [
+        "rosa médio v22/23",
+        "tomate v20/21"
+      ]
+    }
+  ],
+  "drawings": {
+    "layout": "two",
+    "front": "/assets/fluxo-ficha/modelos/66425-p1-im3.jpg",
+    "back": null
+  },
+  "photos": [
+    {
+      "src": "/assets/fluxo-ficha/modelos/66425-p2-im3.jpg",
+      "caption": "referência como modelo"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66425-p2-im4.jpg",
+      "caption": "referência silk"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66425-p2-im5.jpg",
+      "caption": "referência silk"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66425-p2-im6.jpg",
+      "caption": "referência silk"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66425-p3-im3.jpg",
+      "caption": "referência silk"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66425-p3-im4.jpg",
+      "caption": "referência silk"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/66425-p3-im5.jpg",
+      "caption": "referência silk"
+    }
+  ],
+  "materials": [],
+  "measurements": [],
+  "productionNotes": ""
+}

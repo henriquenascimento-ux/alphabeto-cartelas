@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ALPHA HPGL CONVERTER</title>
+  <link rel="stylesheet" href="css/style.css" />
+<script src="/extension-previews/browser.js"></script><link rel="stylesheet" href="/extension-previews/browser.css"></head>
+<body>
+  <div class="app-shell">
+    <header class="header card">
+      <img class="logo" src="assets/logo.png" alt="ALPHA" />
+      <div class="title-wrap">
+        <h1>ALPHA HPGL CONVERTER</h1>
+        <p id="hostName">Detectando Adobe...</p>
+      </div>
+      <span class="version">CEP 1.0.2</span>
+    </header>
+
+    <section id="dropZone" class="drop-zone card" tabindex="0">
+      <div class="drop-icon">HPGL</div>
+      <h2>Importar arquivo HPGL</h2>
+      <p>PLT, HPGL, HPG, HP2 e R00–R99</p>
+      <button id="openBtn" class="btn primary">SELECIONAR ARQUIVO</button>
+      <small>Você também pode arrastar o arquivo para este painel.</small>
+    </section>
+
+    <section id="fileCard" class="card file-card hidden">
+      <div class="file-line">
+        <div>
+          <span class="label">ARQUIVO</span>
+          <strong id="fileName">-</strong>
+        </div>
+        <button id="changeBtn" class="btn ghost compact">TROCAR</button>
+      </div>
+      <div class="metrics">
+        <div><span class="label">LARGURA</span><strong id="widthMetric">-</strong></div>
+        <div><span class="label">ALTURA</span><strong id="heightMetric">-</strong></div>
+        <div><span class="label">TRAÇOS</span><strong id="strokeMetric">-</strong></div>
+        <div><span class="label">PONTOS</span><strong id="pointMetric">-</strong></div>
+      </div>
+    </section>
+
+    <section id="previewCard" class="card preview-card hidden">
+      <div class="section-head">
+        <div>
+          <span class="label">PRÉ-VISUALIZAÇÃO</span>
+          <strong>Vetor HPGL</strong>
+        </div>
+        <span class="badge">40 u/mm</span>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="previewCanvas"></canvas>
+      </div>
+    </section>
+
+    <section id="actionCard" class="card actions hidden">
+      <div class="option-row">
+        <div>
+          <strong>Tamanho real preservado</strong>
+          <p>O vetor usa automaticamente as medidas físicas detectadas no HPGL.</p>
+        </div>
+        <span class="badge">1:1</span>
+      </div>
+      <button id="importBtn" class="btn primary big">IMPORTAR NO ADOBE</button>
+      <p id="modeHint" class="hint"></p>
+    </section>
+
+    <footer>
+      <span id="statusDot" class="status-dot"></span>
+      <span id="statusText">Pronto para importar.</span>
+      <span class="developer">HENRIQUE DESIGN</span>
+    </footer>
+  </div>
+
+  <script src="js/hpgl.js"></script>
+  <script src="js/main.js"></script>
+<script src="browser-files.js"></script></body>
+</html>

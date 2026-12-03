@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "stage": "Estilo",
+  "fields": {
+    "reference": "5K-66040",
+    "relatedReference": "",
+    "description": "Arco com laço e cavalo",
+    "section": "Acessórios",
+    "grade": "700",
+    "sizes": "Único",
+    "collection": "Coleção Verão 27/28",
+    "suggestedPrice": "49,95",
+    "preCostPrice": "",
+    "finalPrice": "",
+    "coordinate": "Pop pônei",
+    "map": "Agosto",
+    "fabric": "-Pele de pêssego",
+    "stylist": "Ana",
+    "designer": "",
+    "patternMaker": "",
+    "pilotMaker": "",
+    "construction": "-Arco de 1,5 cm encapado em pele de pêssego, com laço grande e aplique bordado de\ncavalo;",
+    "artwork": "-Arco de 1,5 cm encapado em pele de pêssego, com laço grande e aplique bordado de cavalo;\n-Aarco e laço em pele de pêssego sublimado com estampa xadrez (fundo da estampa pop pônei);\n-bordado de cavalo (ideia de usar um dos cavalos da estampa pop pônei;",
+    "theme": "Animais",
+    "backgroundColor1": "Azul",
+    "backgroundColor2": "",
+    "category": "Cabelo"
+  },
+  "colorParts": [
+    "Arco"
+  ],
+  "colors": [
+    {
+      "color": "Cores",
+      "quantity": "100%",
+      "values": [
+        "off — sublimado"
+      ]
+    }
+  ],
+  "drawings": {
+    "layout": "two",
+    "front": "/assets/fluxo-ficha/modelos/66040-p1-im3.jpg",
+    "back": null
+  },
+  "photos": [],
+  "materials": [],
+  "measurements": [],
+  "productionNotes": ""
+}

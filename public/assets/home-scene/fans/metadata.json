@@ -1,0 +1,99 @@
+{
+  "fans": {
+    "left": {
+      "source": "fan-left.png",
+      "hub": [
+        84.5,
+        86.5
+      ],
+      "ellipse": [
+        67.24724546419999,
+        74.93563588379999,
+        34.34962781
+      ],
+      "placement": [
+        9.03268565,
+        539.952635,
+        0.371396398,
+        0.372175657
+      ],
+      "native_size": [
+        166,
+        176
+      ],
+      "scene_hub": [
+        40.415681281,
+        572.1458293305
+      ],
+      "scene_size": [
+        61.651802068,
+        65.502915632
+      ],
+      "source_rgb_preserved": true,
+      "donor_pixels": {
+        "rotor": 3152,
+        "cavity": 2542
+      },
+      "layers": {
+        "cavity": "left-cavity.png",
+        "rotor": "left-rotor.png",
+        "fixed": "left-fixed.png"
+      },
+      "animation": {
+        "duration_seconds": 10,
+        "timing": "linear",
+        "iterations": "infinite",
+        "degrees": 360
+      }
+    },
+    "right": {
+      "source": "fan-right.png",
+      "hub": [
+        94,
+        90.5
+      ],
+      "ellipse": [
+        79.1849572276,
+        74.8617787484,
+        -34.72494578
+      ],
+      "placement": [
+        269.480977,
+        534.054393,
+        0.371562712,
+        0.371665697
+      ],
+      "native_size": [
+        187,
+        183
+      ],
+      "scene_hub": [
+        304.407871928,
+        567.6901385785
+      ],
+      "scene_size": [
+        69.482227144,
+        68.01482255100001
+      ],
+      "source_rgb_preserved": true,
+      "donor_pixels": {
+        "rotor": 3585,
+        "cavity": 3231
+      },
+      "layers": {
+        "cavity": "right-cavity.png",
+        "rotor": "right-rotor.png",
+        "fixed": "right-fixed.png"
+      },
+      "animation": {
+        "duration_seconds": 10,
+        "timing": "linear",
+        "iterations": "infinite",
+        "degrees": 360
+      }
+    }
+  },
+  "limitations": [
+    "Flattened blade/grille textures are separated approximately using masks and donors from the same original fan. Rim, hub, grille geometry and source RGB values remain fixed."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "fichas-1.3.0": {
+    "package": "ALPHABETO-FICHAS-1.3.0-Setup.exe",
+    "sha256": "5e53d2ae3f41a3dbb9dd33426abbaf44d872d577e4430160ccee416011265cfa"
+  },
+  "identificador-1.1.1": {
+    "package": "ALPHABETO-Identificador-Photoshop-1.1.1-Setup.exe",
+    "sha256": "e298366bdd8818de429cf6f57d8930aca8cd18c9b11c4b04909ccd89c83eb1af"
+  },
+  "hpgl-1.0.2": {
+    "package": "ALPHA_HPGL_CEP_Illustrator_Photoshop_v1.0.2 (1).zip",
+    "sha256": "d5e6e2c898b1c6d99288d879eb4a84138dfc8e8d1dbcdfb74b677afeb51ca80e"
+  },
+  "combined": {
+    "package": "ALPHABETO-Extensoes-Illustrator-Photoshop-1.0.2-Setup.exe",
+    "sha256": "1fda0586a16cb3d313ae206aace0b4367ba9c10ba1f7d0ae071fe77466398cfe",
+    "interfaces": [
+      "fichas-1.3.0",
+      "identificador-1.1.1"
+    ],
+    "note": "Both bundled interfaces were byte-compared with their standalone interface resources."
+  }
+}

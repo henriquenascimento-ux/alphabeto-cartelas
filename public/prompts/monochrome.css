@@ -1,0 +1,37 @@
+:root{--accent:#000;--accent-hover:#262626;--accent-pale:#f4f4f4;--line:#e4e4e4;--paper-2:#fafafa}
+body.dark{--accent:#fff;--accent-hover:#e5e5e5;--accent-pale:#262626;--line:#27272a;--paper-2:#0f0f12}
+.button.primary,.carousel-nav:not(:disabled):hover{background:#000;border-color:#000;color:#fff}
+.button.primary:hover{background:#262626;border-color:#262626}
+.button.danger{color:var(--ink);border-color:var(--line)}
+.tech-mark.aquarela,.tech-mark.pastel{background:var(--paper-2);color:var(--ink)}
+.save-note i{background:var(--soft)}
+/* Default actions stay outlined. Only pressed/selected controls are filled. */
+button{background:var(--paper)!important;color:var(--ink)!important;border-color:var(--line)!important;box-shadow:none!important}
+body.dark button{background:#181818!important;color:#fff!important;border-color:#525252!important}
+button:hover:not(:disabled){border-color:var(--ink)!important}
+button:is(:active,.active,.on,[aria-pressed="true"],[aria-selected="true"]):not(:disabled){background:#000!important;color:#fff!important;border-color:#000!important}
+button :is(svg,span,em){color:inherit!important}
+/* Match Criar referência: 14px headings, 12px text and 30px action buttons. */
+:root{--bg:#F7F9F8;--ink:#202830;--soft:#728090;--app-font:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,'Open Sans','Helvetica Neue',sans-serif}
+body.dark{--bg:#101010;--paper:#18181b;--ink:#f4f4f5;--soft:#a1a1aa;--faint:#71717a}
+body{font-family:var(--app-font);background:var(--bg)}
+.workspace{--gutter:30px;width:100%;max-width:1600px;margin-inline:auto;padding:28px var(--gutter) 32px}
+.topbar{height:auto;min-height:0;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;padding:0;border:0;background:transparent}
+.header-brand{flex:1 1 260px}
+.brand-symbol{display:none}
+.brand-copy :is(h1,strong){margin:0;font-size:14px;font-weight:700;line-height:20px;letter-spacing:normal}
+.brand-copy small{margin-top:4px;font-size:12px;line-height:16px;color:var(--soft)}
+.top-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.button,.top-actions .button{min-height:30px;padding:6px 12px!important;border:1px solid var(--line);border-radius:12px;font-size:12px;font-weight:600;line-height:16px;gap:6px}
+.button .icon,.top-actions .button .icon{width:14px;height:14px}
+.searchbox,.select-wrap{height:34px}
+.searchbox .icon,.select-wrap .icon{width:14px;height:14px}
+.icon-button{width:30px;height:30px}
+.library-tabs{gap:8px;margin-bottom:12px}
+.library-tab{min-height:30px;padding:6px 12px;font-size:12px;font-weight:600;line-height:16px;border-radius:12px}
+.card h3{font-size:14px;font-weight:700;line-height:20px;letter-spacing:normal}
+@media(max-width:900px){.workspace{--gutter:18px;padding:22px var(--gutter) 28px}.top-actions .header-tool{width:auto}.top-actions .header-tool .tool-label{display:inline}}
+@media(max-width:650px){.workspace{--gutter:13px;padding:20px var(--gutter) 24px}.topbar{gap:12px;flex:none}.header-brand{flex-basis:100%}.top-actions{width:100%;justify-content:flex-start}.top-actions .header-tool{flex:0 1 auto}}
+
+/* The prompt preview uses the same inset tone as the image drop area. */
+body.dark .card:hover{border-color:#3f3f46}

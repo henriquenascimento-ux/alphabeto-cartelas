@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "stage": "Estilo",
+  "fields": {
+    "reference": "11C-65546A",
+    "relatedReference": "11C-65546B",
+    "description": "Conjunto camiseta m/c com bermuda Dino Park",
+    "section": "Criança MO",
+    "grade": "1500",
+    "sizes": "2-4-6-8-10-12",
+    "collection": "Coleção Inverno 27",
+    "suggestedPrice": "159,95",
+    "preCostPrice": "",
+    "finalPrice": "",
+    "coordinate": "conjunto avulso",
+    "map": "Maio",
+    "fabric": "Camiseta: 1/2 malha e ribana trama larga\nBermuda: Sobra moletinho alok",
+    "stylist": "Carolina",
+    "designer": "",
+    "patternMaker": "",
+    "pilotMaker": "",
+    "construction": "Conjunto:\n- Camiseta m/c\n- Modelo básico\n- Ribana trama larga na gola, sem seca suor\n- Silk frente\n- Etiqueta orelhinha vestorinho comum\n- Bermuda modelo básico",
+    "artwork": "Silk:\n- Ideia de desenho como na ref1, retângulo chapado na cor da bermuda (caramelo) com desenho e escrito\nvazado, ideia de modelo de dino na ref2, alguns detalhes nele e os escritos menores em marinho, ideia de\nmodelo de olho para o dino na ref3.",
+    "theme": "Dino",
+    "backgroundColor1": "Branco",
+    "backgroundColor2": "Terroso",
+    "category": "Conjunto"
+  },
+  "colorParts": [
+    "Camiseta/ribana",
+    "Bermuda"
+  ],
+  "colors": [
+    {
+      "color": "Cores",
+      "quantity": "100%",
+      "values": [
+        "Branca",
+        "caramelo e marinho"
+      ]
+    }
+  ],
+  "drawings": {
+    "layout": "full",
+    "front": "/assets/fluxo-ficha/modelos/65546A-p1-im3.jpg",
+    "back": null
+  },
+  "photos": [
+    {
+      "src": "/assets/fluxo-ficha/modelos/65546A-p2-im3.jpg",
+      "caption": "ref1: ideia de desenho para o silk"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/65546A-p2-im4.jpg",
+      "caption": "ref2: ideia de modelo para o dino"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/65546A-p2-im5.jpg",
+      "caption": "ref3: ideia de modelo de olho"
+    }
+  ],
+  "materials": [],
+  "measurements": [],
+  "productionNotes": ""
+}

@@ -1,0 +1,226 @@
+{
+  "width": 2048,
+  "height": 1143,
+  "sources": {
+    "clouds.png": {
+      "sha256": "be783a0112d4950a1ee7e124846dfaafa34315eb59d44bbc020af5ee4885b162",
+      "width": 1672,
+      "height": 941
+    },
+    "factory.png": {
+      "sha256": "631d259023af3fc15265dd0113fc65b0f6b2cd12841286859aaf784625bca185",
+      "width": 2048,
+      "height": 1143
+    },
+    "fan-left.png": {
+      "sha256": "6ef4b96bde1b95061784b4471fc2051ee1dbdddcaeb08f3bfa81cb62bb177876",
+      "width": 166,
+      "height": 176
+    },
+    "fan-right.png": {
+      "sha256": "6aaac7f4b69fa5b79eba1e67510e101e8e2b4b48740589894e386b2072a45d5e",
+      "width": 187,
+      "height": 183
+    }
+  },
+  "clouds": [
+    {
+      "id": "cloud-01",
+      "sourceLayer": 1,
+      "asset": "clouds/cloud-01.png",
+      "width": 349.40000000000003,
+      "height": 189.10000000000002,
+      "left": 490,
+      "top": 26,
+      "duration": 160
+    },
+    {
+      "id": "cloud-02",
+      "sourceLayer": 2,
+      "asset": "clouds/cloud-02.png",
+      "width": 189.10000000000002,
+      "height": 104.5,
+      "left": 1604,
+      "top": 45,
+      "duration": 152
+    },
+    {
+      "id": "cloud-03",
+      "sourceLayer": 3,
+      "asset": "clouds/cloud-03.png",
+      "width": 152.3,
+      "height": 70.7,
+      "left": 1098,
+      "top": 38,
+      "duration": 144
+    },
+    {
+      "id": "cloud-04",
+      "sourceLayer": 4,
+      "asset": "clouds/cloud-04.png",
+      "width": 118.5,
+      "height": 59.900000000000006,
+      "left": 1285,
+      "top": 108,
+      "duration": 128
+    },
+    {
+      "id": "cloud-05",
+      "sourceLayer": 5,
+      "asset": "clouds/cloud-05.png",
+      "width": 59.0,
+      "height": 29.0,
+      "left": 1308,
+      "top": 230,
+      "duration": 104
+    },
+    {
+      "id": "cloud-06",
+      "sourceLayer": 6,
+      "asset": "clouds/cloud-06.png",
+      "width": 120.4,
+      "height": 49.0,
+      "left": 1054,
+      "top": 190,
+      "duration": 120
+    },
+    {
+      "id": "cloud-07",
+      "sourceLayer": 7,
+      "asset": "clouds/cloud-07.png",
+      "width": 115.9,
+      "height": 55.300000000000004,
+      "left": 740,
+      "top": 261,
+      "duration": 112
+    },
+    {
+      "id": "cloud-08",
+      "sourceLayer": 3,
+      "asset": "clouds/cloud-03.png",
+      "width": 152.3,
+      "height": 70.7,
+      "left": 1406,
+      "top": 239,
+      "duration": 136
+    },
+    {
+      "id": "cloud-09",
+      "sourceLayer": 5,
+      "asset": "clouds/cloud-05.png",
+      "width": 59.0,
+      "height": 29.0,
+      "left": 545,
+      "top": 304,
+      "duration": 96
+    }
+  ],
+  "cloudSource": {
+    "name": "nuvens f.psd",
+    "sha256": "a299a9167de4ce6d305e8ec4f5dc7a3ca303a9d5d806f234a0ec5d4cd36818e4",
+    "width": 5056,
+    "height": 3368,
+    "layers": [
+      {
+        "id": 7,
+        "name": "Camada 7",
+        "width": 1159,
+        "height": 553,
+        "left": 424,
+        "top": 2273,
+        "rgbaSha256": "42167a443a9d37c505f39008b21e193ea83f6132183e9676cb92dcbdf07e22fd",
+        "file": "cloud-07.png",
+        "webWidth": 232,
+        "webHeight": 111,
+        "webRgbaSha256": "b022deb7cee4369b593a8309749995149d73d0a134f6992b809054a47dd8be1d"
+      },
+      {
+        "id": 6,
+        "name": "Camada 6",
+        "width": 1204,
+        "height": 490,
+        "left": 1477,
+        "top": 2781,
+        "rgbaSha256": "43f45f0dc2bce799861ae1ee32034a8f996e7adf698801bbd75f8416134ad6cc",
+        "file": "cloud-06.png",
+        "webWidth": 241,
+        "webHeight": 98,
+        "webRgbaSha256": "92269faa0fb86a63e6a38f7d8ac8bdaeac93ee3945d31b09a26da679a5329fcc"
+      },
+      {
+        "id": 5,
+        "name": "Camada 5",
+        "width": 590,
+        "height": 290,
+        "left": 2219,
+        "top": 2340,
+        "rgbaSha256": "f39af0f827aef07110604ad69a52d425ed6fb7a1a0302cd2a74977535ab186b4",
+        "file": "cloud-05.png",
+        "webWidth": 118,
+        "webHeight": 58,
+        "webRgbaSha256": "887737b21290e2913690c4d8bd5e5231fd55009f4198cf2d325f63a994d3c5c5"
+      },
+      {
+        "id": 4,
+        "name": "Camada 4",
+        "width": 1185,
+        "height": 599,
+        "left": 3128,
+        "top": 2703,
+        "rgbaSha256": "e8c507327653504edb23ed0a3b8381e3eb425859bfa7bd3784f97db56e7b1f39",
+        "file": "cloud-04.png",
+        "webWidth": 237,
+        "webHeight": 120,
+        "webRgbaSha256": "204e7dd7a2515c3d06008f92eb68f835dec0cce93a523e0761a8c379485f5483"
+      },
+      {
+        "id": 3,
+        "name": "Camada 3",
+        "width": 1523,
+        "height": 707,
+        "left": 3347,
+        "top": 1871,
+        "rgbaSha256": "87b0049aa10f5740fe46cee24b0bbebced12c5ac6ced23bf17f569e4c4b3100e",
+        "file": "cloud-03.png",
+        "webWidth": 305,
+        "webHeight": 141,
+        "webRgbaSha256": "0b8cbe07a34e751b26abadfbec3eb0da0e9a96ff39734684e7eceb8b7e11b12b"
+      },
+      {
+        "id": 2,
+        "name": "Camada 2",
+        "width": 1891,
+        "height": 1045,
+        "left": 3111,
+        "top": 111,
+        "rgbaSha256": "854b818288c958b44f2fe71fc322081403c82abc348ce34dda7b228fb7e053a0",
+        "file": "cloud-02.png",
+        "webWidth": 378,
+        "webHeight": 209,
+        "webRgbaSha256": "09c23484e043e49dec5772c141c17e86f422cb17c8e1c30ad9181a85eac3feef"
+      },
+      {
+        "id": 1,
+        "name": "Camada 1",
+        "width": 3494,
+        "height": 1891,
+        "left": 104,
+        "top": 238,
+        "rgbaSha256": "16b58a365659ae7b935f2605184c8281dc1ef18388bfddfa08faf0a0907e4194",
+        "file": "cloud-01.png",
+        "webWidth": 699,
+        "webHeight": 378,
+        "webRgbaSha256": "f9dc65948f2ba30e2855ea0c87c984a25b1241f1789f0a0cf47138e2376c2579"
+      }
+    ]
+  },
+  "mobile": {
+    "asset": "source/factory-mobile.png",
+    "skyMask": "mobile-sky-mask.png",
+    "sha256": "eca3b121d24dcd3b5bae2391f85753297ca23c76cf6cb5fca004e9f5d6e283cf",
+    "width": 1054,
+    "height": 2048,
+    "sceneWidth": 836,
+    "sceneBottom": 1063
+  }
+}

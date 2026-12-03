@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "stage": "Estilo",
+  "fields": {
+    "reference": "4F-66422A",
+    "relatedReference": "4F-66422B",
+    "description": "Conjunto regata e short estampado Skates",
+    "section": "Criança MO",
+    "grade": "1500",
+    "sizes": "2-4-6-8-10-12",
+    "collection": "Coleção Verão 27/28",
+    "suggestedPrice": "139,95",
+    "preCostPrice": "",
+    "finalPrice": "",
+    "coordinate": "conjunto avulso",
+    "map": "Outubro",
+    "fabric": "regata: 1/2 malha e ribana\nshort: opaque",
+    "stylist": "Carolina",
+    "designer": "Henrique",
+    "patternMaker": "",
+    "pilotMaker": "",
+    "construction": "Conjunto:\n- Regata modelo básico\n- Ribana na gola e cava, sem seca suor\n- Silk frente\n- Etiqueta orelhinha comum\n- Short sublimado estampado\n- Modelo básico",
+    "artwork": "Silk:\n- Ideia de desenho e traço na ref1,  mas no meio ser 3 poses de skate diferente, escrito em volta em português ao\na ver com isso, tudo só no contorno mangaba ou gelatina\n\nSublimação:\n- Ideia ser o fundo mangaba ver 26/27 com skates como na ref2, eles se encaixando mas os modelos mais\nsimples e arredondas, sem contorno e muito detalhe, eles em gelatina ver 26/27, oceano ver 27/28 e azul\ncremoso ver 26/27",
+    "theme": "Skate",
+    "backgroundColor1": "Azul",
+    "backgroundColor2": "Coral",
+    "category": "Conjunto"
+  },
+  "colorParts": [
+    "Regata/ribana",
+    "Short"
+  ],
+  "colors": [
+    {
+      "color": "Cores",
+      "quantity": "100%",
+      "values": [
+        "oceano ver 27/28",
+        "sublimado estampado"
+      ]
+    }
+  ],
+  "drawings": {
+    "layout": "full",
+    "front": "/assets/fluxo-ficha/modelos/65422A-p1-im3.jpg",
+    "back": null
+  },
+  "photos": [
+    {
+      "src": "/assets/fluxo-ficha/modelos/65422A-p2-im3.jpg",
+      "caption": "ref1: ideia de desenho e traço para o silk"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/65422A-p2-im4.jpg",
+      "caption": "ref2: ideia de padrão para a estampa"
+    }
+  ],
+  "materials": [],
+  "measurements": [],
+  "productionNotes": ""
+}

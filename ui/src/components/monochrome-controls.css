@@ -1,0 +1,23 @@
+/* Shared action states. Color samples with an inline background and image
+   previews retain their original pixels; only the interface chrome is styled. */
+#app-controls{--control-surface:#fff;--control-ink:#181818;--control-border:#d4d4d4}
+.dark #app-controls{--control-surface:#181818;--control-ink:#fff;--control-border:#525252}
+#app-controls button:not([style*="background"]):not(#navbar-logo-btn):not(.ficha-folder-toggle):not(:has(img)){
+  background:var(--control-surface)!important;
+  color:var(--control-ink)!important;
+  border-color:var(--control-border)!important;
+  box-shadow:none!important;
+}
+#app-controls button:not([style*="background"]):not(#navbar-logo-btn):not(:has(img)):hover:not(:disabled){border-color:var(--control-ink)!important}
+#app-controls button:not([style*="background"]):not(#navbar-logo-btn):not(:has(img)):is(:active,[aria-pressed="true"],[aria-selected="true"],[aria-current="page"],.is-selected,.selected,.is-active):not(:disabled){
+  background:#000!important;color:#fff!important;border-color:#000!important;
+}
+#app-controls button:not([style*="background"]):not(#navbar-logo-btn):not(:has(img)) :is(svg,span){color:inherit!important}
+#app-controls button:not([style*="background"]):is(:active,[aria-pressed="true"],[aria-selected="true"],[aria-current="page"],.is-selected,.selected,.is-active):not(:disabled) span:not([style*="background"]){background:transparent!important}
+#app-controls button:focus-visible{outline:2px solid var(--control-ink);outline-offset:3px}
+#app-controls input[type="range"]:not(#edit-color-modal input){accent-color:var(--control-ink)}
+/* Pointer hover stays separate from the black pressed/current-page state. */
+@media (hover:hover){
+  #app-controls #app-sidebar nav :is(button,a):hover:not(:active):not([aria-current="page"]):not(:disabled){background:#E8E8E8!important;color:#181818!important}
+  #app-controls #app-sidebar nav :is(button,a):hover:not(:active):not([aria-current="page"]):not(:disabled) :is(svg,span){color:inherit!important}
+}

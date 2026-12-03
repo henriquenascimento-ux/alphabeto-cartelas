@@ -1,0 +1,51 @@
+{
+  "name": "cartelas-fabrijet",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "install:ci": "node scripts/platform-task.mjs install",
+    "dev": "node scripts/platform-task.mjs dev",
+    "build": "node scripts/platform-task.mjs build",
+    "start": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext start",
+    "test": "npm run build && node --test tests/industrial-pdf-import.test.mjs tests/app-routes.test.mjs tests/app-route-pages.test.mjs tests/home-stack.test.mjs tests/home-layout.test.mjs tests/access-devices.test.mjs tests/device-presence.test.mjs tests/device-access-panel.test.mjs tests/home-scene.test.mjs tests/live-color-camera.test.mjs tests/rocket-interaction.test.mjs tests/rendered-html.test.mjs tests/intro-cinematic.test.mjs tests/downloads.test.mjs tests/search-position.test.mjs tests/extension-previews.test.mjs tests/industrial-fichas.test.mjs tests/industrial-fichas-storage.test.mjs tests/industrial-ficha-library.test.mjs tests/industrial-ficha-editor.test.mjs tests/industrial-large-images.test.mjs tests/fluxo-ficha.test.mjs tests/fluxo-ficha-editor.test.mjs tests/fluxo-ficha-library.test.mjs tests/fluxo-ficha-pdf.test.mjs tests/fluxo-ficha-images.test.mjs tests/fluxo-ficha-draft.test.mjs tests/fluxo-fichas-storage.test.mjs tests/fluxo-ficha-worker.test.mjs tests/alpha-flux.test.mjs tests/alpha-flux-storage.test.mjs tests/prompts-library.test.mjs tests/ficha-carousel.test.mjs tests/fichaGroups.test.mjs tests/ficha-reference-storage.test.mjs tests/ficha-folder.test.mjs tests/ficha-save.test.mjs tests/ficha-copy-notices.test.mjs tests/legacy-ai-export.test.mjs tests/color-editor.test.mjs tests/aviamentos.test.mjs tests/aviamentos-storage.test.mjs",
+    "lint": "bash scripts/sites-env.sh -- eslint . --ignore-pattern dist --ignore-pattern .next",
+    "db:generate": "node scripts/platform-task.mjs generate",
+    "test:fichas": "node --experimental-strip-types tests/fichaGroups.test.mjs && node --test tests/ficha-carousel.test.mjs tests/ficha-reference-storage.test.mjs tests/ficha-folder.test.mjs tests/ficha-save.test.mjs tests/ficha-copy-notices.test.mjs tests/legacy-ai-export.test.mjs"
+  },
+  "dependencies": {
+    "ag-psd": "^31.0.2",
+    "drizzle-orm": "0.45.2",
+    "fflate": "0.7.4",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.546.0",
+    "next": "16.2.6",
+    "pdfjs-dist": "6.4.299",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "utif2": "4.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "react-server-dom-webpack": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "0.0.50",
+    "vite": "8.0.13",
+    "wrangler": "4.92.0"
+  },
+  "type": "module",
+  "displayName": "ALPHA CARTELAS"
+}

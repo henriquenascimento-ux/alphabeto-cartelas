@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ALPHABETO • Fichas 1.2.1</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header><div class="brand"><img src="assets/logo.svg" alt="ALPHABETO" /></div><span class="offline">● Catálogo local</span></header>
+  <nav class="tabs" aria-label="Abas da extensão">
+    <button id="tab-identifier" class="active" type="button">Identificador de Cores</button>
+    <button id="tab-ficha" type="button">Criar Ficha <span id="ficha-count">0</span></button>
+  </nav>
+  <main>
+    <section id="identifier-view">
+      <div class="intro"><strong>Encontre a cor certa</strong><span id="catalog-count"></span></div>
+      <p class="hint">Use a seleção do Illustrator, uma imagem/PSD ou pesquise as amostras. PSDs usam somente os canais spot.</p>
+      <label class="field"><span>Perfil de cor</span><select id="profile-select"></select></label>
+      <div class="actions"><button type="button" id="read-selection" class="primary">Ler seleção do Illustrator</button><label class="button">Abrir imagem ou PSD<input type="file" id="image-file" accept=".psd,image/png,image/jpeg,image/webp" hidden /></label></div>
+      <div id="image-box" class="image-box hidden"><img id="image-preview" alt="Prévia do arquivo" /><p id="image-note"></p></div>
+      <div id="result-section" class="hidden"><h2>Cores identificadas</h2><div id="results"></div></div>
+      <label class="field"><span>Buscar amostras por nome, referência ou cartela</span><input id="sample-search" type="search" placeholder="Ex.: laranja, 15-1247, inverno" /></label>
+      <div id="sample-list" class="sample-list"></div>
+    </section>
+    <section id="ficha-view" class="hidden">
+      <div class="intro"><strong>Ficha técnica</strong><button id="new-ficha" type="button">Nova ficha</button></div>
+      <button class="button existing-ficha" id="open-ficha" type="button">Abrir ficha existente (.ai ou .json)</button>
+      <input id="import-ficha" type="file" accept=".ai,.json,application/json" hidden />
+      <div id="import-report" class="import-report hidden" role="note"></div>
+      <p class="hint">Preencha os dados, escolha até 14 cores e gere uma folha A4 no Illustrator. Exporte o arquivo da ficha para importar no site.</p>
+      <div class="form-grid">
+        <label class="field"><span>Referência / Código *</span><input id="f-code" maxlength="100" placeholder="Ex.: 66138" /></label>
+        <label class="field"><span>Tipo</span><select id="f-type"><option value="silk">Silk</option><option value="sublimation">Sublimação</option></select></label>
+        <label class="field"><span>Linha / Trabalho</span><input id="f-jobLine" maxlength="100" /></label>
+        <label class="field"><span>Tecido</span><input id="f-fabric" maxlength="100" /></label>
+        <label class="field"><span>Desenhista</span><input id="f-designer" maxlength="100" /></label>
+        <label class="field"><span>Modelista</span><input id="f-patternMaker" maxlength="100" /></label>
+        <label class="field"><span>Localização</span><input id="f-placement" maxlength="100" placeholder="FRENTE LOCALIZADA" /></label>
+        <label class="field"><span>Combinação</span><input id="f-combination" maxlength="100" /></label>
+        <label class="field"><span>Fundo</span><input id="f-background" maxlength="100" /></label>
+        <label class="field"><span>Preço</span><input id="f-price" maxlength="100" /></label>
+        <label class="field"><span>Grade</span><input id="f-grade" maxlength="100" /></label>
+        <label class="field"><span>Máquina</span><input id="f-machine" maxlength="100" /></label>
+        <label class="field"><span>Fornecedor</span><input id="f-supplier" maxlength="100" /></label>
+        <label class="field"><span>Ponto</span><input id="f-point" maxlength="100" /></label>
+        <label class="field"><span>Ângulo</span><input id="f-angle" maxlength="100" /></label>
+        <label class="field"><span>Linhas</span><input id="f-lines" maxlength="100" /></label>
+        <label class="field"><span>Produção</span><input id="f-production" maxlength="100" /></label>
+      </div>
+      <label class="field"><span>Observações</span><textarea id="f-observations" rows="3" maxlength="1500"></textarea></label>
+      <label class="field"><span>Imagem da estampa para o site (opcional)</span><input type="file" id="f-image" accept="image/png,image/jpeg,image/webp" /></label>
+      <div id="f-image-status" class="hint"></div>
+      <img id="f-image-preview" class="f-image-preview hidden" alt="Imagem anexada para o site" />
+      <div class="section-head"><h2>Cores da ficha</h2><button id="choose-colors" type="button">Escolher cores</button></div>
+      <div id="f-colors" class="f-colors empty">Use o Identificador para adicionar as cores.</div>
+      <div class="bottom-actions"><button id="create-artboard" type="button" class="primary">Criar ficha A4 no Illustrator</button><button id="export-ficha" type="button">Exportar ficha para o site</button></div>
+      <p class="hint">O arquivo <strong>.alphaficha.json</strong> pode ser reaberto aqui e importado na Biblioteca de Fichas do site. Fichas .ai também podem ser abertas pelo botão acima. Guarde o JSON junto do .ai.</p>
+    </section>
+  </main>
+  <div id="status" role="status" aria-live="polite"></div>
+  <script src="vendor/CSInterface.js"></script>
+  <script src="catalog-data.js"></script>
+  <script src="psd-reader.js"></script>
+  <script src="ficha-data.js"></script>
+  <script src="bridge.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>
+

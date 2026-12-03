@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ALPHABETO • Identificador de Cores</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header><div class="brand"><img src="assets/logo.svg" alt="ALPHABETO" /></div><div class="header-text">IDENTIFICADOR<br /><span>Photoshop • catálogo local</span></div></header>
+  <main>
+    <div class="section-title"><h1>Identificador de Cores</h1><span id="catalog-count">Carregando…</span></div>
+    <p class="hint">Encontre as amostras das cartelas sem sair do Photoshop. Cada resultado mostra nome, referência, HEX e cartela.</p>
+    <label class="field"><span>Perfil de cor</span><select id="profile-select"></select></label>
+
+    <section class="card">
+      <div class="card-heading"><span class="step">1</span><h2>Imagem aberta</h2></div>
+      <p class="hint">Identifique os canais spot do PSD aberto ou peça sugestões das cores dominantes da imagem atual.</p>
+      <div class="inline-controls"><label class="field compact"><span>Quantidade de sugestões</span><input id="suggestion-count" type="number" min="1" max="24" value="8" /></label><button id="identify-open" type="button" class="primary">Identificar imagem aberta</button></div>
+      <label class="file-button">Abrir outra imagem ou PSD<input type="file" id="file-input" accept=".psd,image/png,image/jpeg,image/webp" hidden /></label>
+    </section>
+
+    <section class="card">
+      <div class="card-heading"><span class="step">2</span><h2>Conta-gotas manual</h2></div>
+      <p class="hint">Pressione <strong>I</strong> no Photoshop e clique na cor desejada. Depois leia a cor atual abaixo. Você também pode clicar diretamente na prévia.</p>
+      <div class="inline-controls"><button id="read-eyedropper" type="button" class="primary">Ler cor do conta-gotas</button><button id="watch-eyedropper" type="button">Acompanhar: desligado</button></div>
+      <div id="foreground" class="foreground hidden"><span id="foreground-swatch" class="swatch"></span><div><strong id="foreground-hex"></strong><small>Cor atual do Photoshop</small></div></div>
+    </section>
+
+    <div id="preview-panel" class="preview-panel hidden"><div class="section-title"><h2>Prévia da imagem</h2><span id="preview-source"></span></div><img id="preview-image" alt="Imagem analisada" title="Clique para usar o conta-gotas" /><p class="hint">Clique na imagem para identificar uma cor exata.</p></div>
+
+    <section id="results-panel" class="hidden"><div class="section-title"><h2>Cores identificadas</h2><button id="clear-results" type="button">Limpar</button></div><div id="results"></div></section>
+
+    <section class="search-section"><div class="section-title"><h2>Todas as amostras</h2><span>Catálogo offline</span></div><label class="field"><span>Nome, referência, HEX ou cartela</span><input id="sample-search" type="search" placeholder="Ex.: laranja, 15-1247, inverno" /></label><div id="sample-list"></div></section>
+  </main>
+  <div id="status" role="status" aria-live="polite"></div>
+  <script src="vendor/CSInterface.js"></script>
+  <script src="catalog-data.js"></script>
+  <script src="psd-reader.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

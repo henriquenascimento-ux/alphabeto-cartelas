@@ -1,0 +1,624 @@
+.alpha-flux-module {
+  --color-primary: #e87716;
+  --color-primary-hover: #d3660d;
+  --color-primary-active: #bc5809;
+  --color-primary-soft: #fef5ed;
+  --color-primary-soft-hover: #fde8d7;
+  --color-primary-border: #f8c9a3;
+  --color-primary-text: #b65207;
+
+  /* Padronização do Laranja Oficial Alphabeto para todas as classes orange-* do sistema */
+  --color-orange-50: #fef5ed;
+  --color-orange-100: #fde8d7;
+  --color-orange-200: #f8c9a3;
+  --color-orange-300: #f2a468;
+  --color-orange-400: #ee8c38;
+  --color-orange-500: #e87716;
+  --color-orange-600: #d3660d;
+  --color-orange-700: #b04f09;
+  --color-orange-800: #8d3e0c;
+  --color-orange-900: #71330d;
+  --color-orange-950: #3f1905;
+
+  /* PALETA PRINCIPAL DE APOIO ALPHAFLUX (Cores Complementares Oficiais) */
+  --color-alpha-yellow: #FDEC00;
+  --color-alpha-blue: #42AAFF;
+  --color-alpha-pink: #FDA3ED;
+  --color-alpha-coral: #FF5756;
+  --color-alpha-green: #A9F495;
+}
+
+.alpha-flux-module {
+  --primary: #e87716;
+  --primary-hover: #d3660d;
+  --primary-active: #bc5809;
+  --primary-soft: #fef5ed;
+  --primary-border: #f8c9a3;
+  --primary-text: #b65207;
+
+  /* PALETA PRINCIPAL DE APOIO ALPHAFLUX - Variáveis Globais */
+  --alpha-yellow: #FDEC00;
+  --alpha-blue: #42AAFF;
+  --alpha-pink: #FDA3ED;
+  --alpha-coral: #FF5756;
+  --alpha-green: #A9F495;
+
+  /* CENTRAL THEME TOKENS (LIGHT MODE) */
+  --background: #EEF2F6;
+  --surface: #FFFFFF;
+  --surface-secondary: #F8FAFC;
+  --surface-elevated: #FFFFFF;
+  --border: rgba(226, 232, 240, 0.85);
+  --border-subtle: rgba(241, 245, 249, 0.9);
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --accent: #E87716;
+  --accent-hover: #D3660D;
+  --accent-soft: rgba(232, 119, 22, 0.1);
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+
+  /* Fundos Leves, Bordas e Textos para Badges e Indicadores (WCAG AA) */
+  --alpha-yellow-bg: rgba(253, 236, 0, 0.20);
+  --alpha-yellow-border: rgba(230, 213, 0, 0.70);
+  --alpha-yellow-text: #716400;
+
+  --alpha-blue-bg: rgba(66, 170, 255, 0.14);
+  --alpha-blue-border: rgba(66, 170, 255, 0.55);
+  --alpha-blue-text: #026094;
+
+  --alpha-pink-bg: rgba(253, 163, 237, 0.22);
+  --alpha-pink-border: rgba(244, 114, 208, 0.70);
+  --alpha-pink-text: #961247;
+
+  --alpha-coral-bg: rgba(255, 87, 86, 0.14);
+  --alpha-coral-border: rgba(232, 62, 61, 0.55);
+  --alpha-coral-text: #991B1B;
+
+  --alpha-green-bg: rgba(169, 244, 149, 0.28);
+  --alpha-green-border: rgba(131, 222, 106, 0.75);
+  --alpha-green-text: #145E2E;
+}
+
+.dark .alpha-flux-module,
+.dark .alpha-flux-module {
+  /* CENTRAL THEME TOKENS (DARK MODE) */
+  --background: #121518;
+  --surface: #1C2024;
+  --surface-secondary: #171A1E;
+  --surface-elevated: #22272D;
+  --border: #2D3339;
+  --border-subtle: #23282D;
+  --text-primary: #F5F7FA;
+  --text-secondary: #B4BDC8;
+  --text-muted: #7F8A96;
+  --accent: #E87716;
+  --accent-hover: #F28628;
+  --accent-soft: rgba(232, 119, 22, 0.15);
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+@layer base {
+  .alpha-flux-module {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Plus Jakarta Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #EEF2F6;
+    color: #1E293B;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  .dark .alpha-flux-module,
+  .alpha-flux-module html.dark body {
+    background-color: #121518;
+    color: #F5F7FA;
+  }
+}
+
+/* ==========================================================================
+   ALPHAFLUX SOFT UI & MODERN NEUMORPHISM DESIGN SYSTEM
+   - Fundo Claro: #EEF2F6 (Cinza claro refinado, sem branco chapado)
+   - Fundo Escuro: #121518 (Profundidade macia, sem preto duro)
+   - Superfície Clara: #F8FAFC / #FFFFFF com relevo duplo suave
+   - Superfície Escura: #181C21 / #1C2025 com relevo suave e specular highlight
+   - Laranja Oficial da Marca: #E87716 / #D3660D (com acabamento tátil 3D)
+   ========================================================================== */
+
+/* 1. SOFT UI SURFACES & CONTAINERS */
+.alpha-flux-module .soft-ui-surface {
+  background: #F8FAFC;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 4px 4px 12px rgba(166, 178, 195, 0.25), -4px -4px 12px rgba(255, 255, 255, 0.9);
+}
+
+.dark .alpha-flux-module .soft-ui-surface,
+.alpha-flux-module html.dark .soft-ui-surface {
+  background: #181C21;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.45), -2px -2px 8px rgba(255, 255, 255, 0.035);
+}
+
+/* 2. SOFT UI BUTTONS (Cápsulas e círculos táteis com relevo) */
+.alpha-flux-module .soft-ui-btn {
+  background: linear-gradient(145deg, #ffffff, #edf2f7);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 3px 3px 7px rgba(166, 178, 195, 0.3), -3px -3px 7px rgba(255, 255, 255, 0.95);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.alpha-flux-module .soft-ui-btn:hover {
+  box-shadow: 4px 4px 10px rgba(166, 178, 195, 0.38), -4px -4px 10px rgba(255, 255, 255, 1);
+}
+
+.alpha-flux-module .soft-ui-btn:active {
+  box-shadow: inset 2px 2px 4px rgba(166, 178, 195, 0.38), inset -2px -2px 4px rgba(255, 255, 255, 0.85);
+  transform: scale(0.97);
+}
+
+.dark .alpha-flux-module .soft-ui-btn,
+.alpha-flux-module html.dark .soft-ui-btn {
+  background: linear-gradient(145deg, #22272E, #1A1E23);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.45), -2px -2px 6px rgba(255, 255, 255, 0.035);
+}
+
+.dark .alpha-flux-module .soft-ui-btn:hover,
+.alpha-flux-module html.dark .soft-ui-btn:hover {
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.55), -2px -2px 7px rgba(255, 255, 255, 0.05);
+}
+
+.dark .alpha-flux-module .soft-ui-btn:active,
+.alpha-flux-module html.dark .soft-ui-btn:active {
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.65), inset -1px -1px 3px rgba(255, 255, 255, 0.03);
+  transform: scale(0.97);
+}
+
+/* 3. SOFT UI PRIMARY BUTTON — NOVO PADRÃO CLEAN & MINIMALISTA ALPHAFLUX
+   Fundo neutro (branco no claro, cinza escuro no escuro), borda fina discreta,
+   sombra suave e a cor laranja oficial apenas como detalhe elegante (ícones e borda de foco). */
+.alpha-flux-module .soft-ui-btn-primary {
+  background: #FFFFFF;
+  border: 1px solid rgba(203, 213, 225, 0.85);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  color: #1E293B;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.alpha-flux-module .soft-ui-btn-primary:hover {
+  background: #FFFFFF;
+  border-color: rgba(232, 119, 22, 0.5);
+  box-shadow: 0 2px 6px rgba(232, 119, 22, 0.1);
+  color: #0F172A;
+}
+
+.alpha-flux-module .soft-ui-btn-primary:active {
+  transform: scale(0.98);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.dark .alpha-flux-module .soft-ui-btn-primary,
+.alpha-flux-module html.dark .soft-ui-btn-primary {
+  background: #1C2024;
+  border: 1px solid #2D3339;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  color: #F1F5F9;
+}
+
+.dark .alpha-flux-module .soft-ui-btn-primary:hover,
+.alpha-flux-module html.dark .soft-ui-btn-primary:hover {
+  background: #22272D;
+  border-color: rgba(232, 119, 22, 0.55);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  color: #FFFFFF;
+}
+
+.dark .alpha-flux-module .soft-ui-btn-primary:active,
+.alpha-flux-module html.dark .soft-ui-btn-primary:active {
+  transform: scale(0.98);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Botão da Caixa de Login (com gradiente no Laranja Oficial Alphabeto #E87716 puro, sem tons avermelhados) */
+.alpha-flux-module .soft-ui-btn-login {
+  background: linear-gradient(145deg, #f5892b, #e87716);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 4px 12px rgba(232, 119, 22, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.alpha-flux-module .soft-ui-btn-login:hover {
+  background: linear-gradient(145deg, #f99b45, #ec8124);
+  box-shadow: 0 6px 16px rgba(232, 119, 22, 0.42);
+}
+
+.alpha-flux-module .soft-ui-btn-login:active {
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+  transform: scale(0.98);
+}
+
+.dark .alpha-flux-module .soft-ui-btn-login,
+.alpha-flux-module html.dark .soft-ui-btn-login {
+  background: linear-gradient(145deg, #e87716, #d3660d);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 14px rgba(232, 119, 22, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+}
+
+.dark .alpha-flux-module .soft-ui-btn-login:hover,
+.alpha-flux-module html.dark .soft-ui-btn-login:hover {
+  background: linear-gradient(145deg, #f28628, #e87716);
+  box-shadow: 0 6px 18px rgba(232, 119, 22, 0.4);
+}
+
+.dark .alpha-flux-module .soft-ui-btn-login:active,
+.alpha-flux-module html.dark .soft-ui-btn-login:active {
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.4);
+  transform: scale(0.98);
+}
+
+/* ==========================================================================
+   BREAKPOINTS RESPONSIVOS ESTRITOS (MOBILE <= 768px vs DESKTOP > 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .alpha-flux-module .alpha-desktop-only {
+    display: none !important;
+  }
+  .alpha-flux-module .alpha-mobile-only {
+    display: flex !important;
+  }
+}
+
+@media (min-width: 768.02px) {
+  .alpha-flux-module .alpha-desktop-only {
+    display: flex !important;
+  }
+  .alpha-flux-module .alpha-mobile-only {
+    display: none !important;
+  }
+}
+
+/* 4. SOFT UI INSET (Encaixe suave rebaixado para Busca, Inputs e Poços) */
+.alpha-flux-module .soft-ui-inset {
+  background: #E8EDF2;
+  border: 1px solid rgba(215, 223, 233, 0.8);
+  box-shadow: inset 2.5px 2.5px 5px rgba(166, 178, 195, 0.35), inset -2.5px -2.5px 5px rgba(255, 255, 255, 0.9);
+  transition: all 0.2s ease;
+}
+
+.alpha-flux-module .soft-ui-inset:focus-within,
+.alpha-flux-module .soft-ui-inset:focus {
+  background: #EDF2F7;
+  border-color: rgba(232, 119, 22, 0.5);
+  box-shadow: inset 2.5px 2.5px 5px rgba(166, 178, 195, 0.4), inset -2.5px -2.5px 5px rgba(255, 255, 255, 0.95), 0 0 0 3px rgba(232, 119, 22, 0.15);
+}
+
+.dark .alpha-flux-module .soft-ui-inset,
+.alpha-flux-module html.dark .soft-ui-inset {
+  background: #14171A;
+  border: 1px solid rgba(45, 51, 57, 0.7);
+  box-shadow: inset 2.5px 2.5px 6px rgba(0, 0, 0, 0.6), inset -1.5px -1.5px 4px rgba(255, 255, 255, 0.03);
+}
+
+.dark .alpha-flux-module .soft-ui-inset:focus-within,
+.dark .alpha-flux-module .soft-ui-inset:focus {
+  background: #171A1E;
+  border-color: rgba(232, 119, 22, 0.6);
+  box-shadow: inset 2.5px 2.5px 6px rgba(0, 0, 0, 0.7), inset -1.5px -1.5px 4px rgba(255, 255, 255, 0.05), 0 0 0 3px rgba(232, 119, 22, 0.2);
+}
+
+/* 5. SOFT UI KANBAN COLUMN */
+.alpha-flux-module .soft-ui-column {
+  background: #F4F7FA;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 3px 3px 10px rgba(166, 178, 195, 0.25), -3px -3px 10px rgba(255, 255, 255, 0.9);
+}
+
+.dark .alpha-flux-module .soft-ui-column,
+.alpha-flux-module html.dark .soft-ui-column {
+  background: #171A1E;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.45), -2px -2px 8px rgba(255, 255, 255, 0.03);
+}
+
+/* 6. SOFT UI MODAL & FLOATING PANELS */
+.alpha-flux-module .liquid-glass-modal {
+  background-color: #FFFFFF !important;
+  opacity: 1 !important;
+}
+
+.dark .alpha-flux-module .liquid-glass-modal,
+.alpha-flux-module html.dark .liquid-glass-modal {
+  background-color: #1C2024 !important;
+  opacity: 1 !important;
+}
+
+.alpha-flux-module .soft-ui-modal {
+  background: #FFFFFF;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
+}
+
+.dark .alpha-flux-module .soft-ui-modal,
+.alpha-flux-module html.dark .soft-ui-modal {
+  background: #1C2024;
+  border: 1px solid #2D3339;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6);
+}
+
+.alpha-flux-module .soft-ui-popover {
+  background: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 6px 6px 20px rgba(166, 178, 195, 0.3), -5px -5px 16px rgba(255, 255, 255, 0.9);
+}
+
+.dark .alpha-flux-module .soft-ui-popover,
+.alpha-flux-module html.dark .soft-ui-popover {
+  background: #1C2024;
+  border: 1px solid #2D3339;
+  box-shadow: 8px 8px 24px rgba(0, 0, 0, 0.6), -4px -4px 12px rgba(255, 255, 255, 0.035);
+}
+
+/* ==========================================================================
+   CARDS KANBAN: Visual Soft UI Limpo, Leve, Funcional e Refinado
+   - Modo Claro: Fundo branco, relevo suave duplo (sombra sutil + luz branca superior)
+   - Modo Escuro: Fundo #1C2024, relevo suave escuro, borda discreta
+   ========================================================================== */
+.alpha-flux-module [id^="card-"] {
+  background-color: #FFFFFF !important;
+  border: 1px solid rgba(226, 232, 240, 0.85) !important;
+  outline: none !important;
+  box-shadow: 2.5px 2.5px 7px rgba(166, 178, 195, 0.25), -2px -2px 6px rgba(255, 255, 255, 0.9) !important;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, border-color 0.2s ease !important;
+}
+
+.alpha-flux-module [id^="card-"]:hover {
+  border-color: rgba(203, 213, 225, 0.95) !important;
+  box-shadow: 4px 4px 12px rgba(166, 178, 195, 0.35), -3px -3px 10px rgba(255, 255, 255, 1) !important;
+  transform: translateY(-2px);
+}
+
+.dark .alpha-flux-module [id^="card-"] {
+  background-color: #1C2024 !important;
+  border: 1px solid #2D3339 !important;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.4), -1.5px -1.5px 6px rgba(255, 255, 255, 0.025) !important;
+}
+
+.dark .alpha-flux-module [id^="card-"]:hover {
+  border-color: #3A424A !important;
+  box-shadow: 4px 4px 14px rgba(0, 0, 0, 0.55), -1.5px -1.5px 8px rgba(255, 255, 255, 0.04) !important;
+  transform: translateY(-2px);
+}
+
+/* Área da foto (Flat Lay): borda interna suave, fundo harmônico */
+.alpha-flux-module [id^="card-"] .group\/img {
+  background-color: #FAFCFE !important;
+  border: 1px solid rgba(235, 240, 246, 0.95) !important;
+  box-shadow: inset 1px 1px 3px rgba(166, 178, 195, 0.15), inset -1px -1px 3px rgba(255, 255, 255, 0.8) !important;
+  outline: none !important;
+}
+
+.dark .alpha-flux-module [id^="card-"] .group\/img {
+  background-color: #171A1E !important;
+  border: 1px solid #262B31 !important;
+  box-shadow: inset 1px 1px 3px rgba(0, 0, 0, 0.4), inset -1px -1px 2px rgba(255, 255, 255, 0.02) !important;
+}
+
+/* Estilização consistente de formulários e selects no modo escuro */
+.dark .alpha-flux-module input[type="text"],
+.dark .alpha-flux-module input[type="search"],
+.dark .alpha-flux-module input[type="password"],
+.dark .alpha-flux-module input[type="email"],
+.dark .alpha-flux-module select,
+.dark .alpha-flux-module textarea {
+  color: #F5F7FA;
+}
+
+.dark .alpha-flux-module select option {
+  background-color: #1C2024;
+  color: #F5F7FA;
+}
+
+/* Micro-animations and Apple Touch Feedback */
+.alpha-flux-module .apple-press {
+  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.alpha-flux-module .apple-press:active {
+  transform: scale(0.96);
+}
+
+/* Apple/macOS Discreet Scrollbars */
+.alpha-flux-module ::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.alpha-flux-module ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.alpha-flux-module ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+.alpha-flux-module ::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+.dark .alpha-flux-module ::-webkit-scrollbar-thumb,
+.alpha-flux-module html.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.18);
+}
+
+.dark .alpha-flux-module ::-webkit-scrollbar-thumb:hover,
+.alpha-flux-module html.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.35);
+}
+
+/* Modais e painéis sem barra de rolagem aparente */
+.alpha-flux-module .no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.alpha-flux-module .no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.alpha-flux-module .subtle-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.alpha-flux-module .subtle-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.alpha-flux-module .subtle-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.18);
+  border-radius: 9999px;
+}
+.alpha-flux-module .subtle-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.35);
+}
+.alpha-flux-module .subtle-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.18) transparent;
+}
+
+@media print {
+  .alpha-flux-module {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Ocultar todos os elementos do sistema exceto o container de impressão da ficha */
+  .alpha-flux-module .no-print,
+  .alpha-flux-module nav,
+  .alpha-flux-module aside,
+  .alpha-flux-module header,
+  .alpha-flux-module #internal-chat-widget,
+  .alpha-flux-module .toast-notification,
+  .alpha-flux-module .kanban-board-container {
+    display: none !important;
+  }
+
+  .alpha-flux-module .page-break {
+    page-break-after: always !important;
+    break-after: page !important;
+  }
+
+  .alpha-flux-module .print-page {
+    box-shadow: none !important;
+    border: 1px solid #94a3b8 !important;
+    margin: 0 0 20px 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    page-break-inside: avoid !important;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 6mm;
+  }
+}
+
+/* ==========================================================================
+   ANIMAÇÃO CINEMATOGRÁFICA DE ABERTURA - ALPHAFLUX
+   Sequência elegante: Símbolo 'a' -> ALPHAFLUX -> Gestão de Fluxo Alphabeto
+   ========================================================================== */
+@keyframes alpha-intro-symbol {
+  0% {
+    opacity: 0;
+    transform: scale(0.85);
+    filter: blur(5px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0px);
+  }
+}
+
+@keyframes alpha-intro-sheen {
+  0% {
+    transform: translateX(-140%) rotate(25deg);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.65;
+  }
+  75% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateX(240%) rotate(25deg);
+    opacity: 0;
+  }
+}
+
+@keyframes alpha-intro-title {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+    clip-path: inset(0 100% 0 0);
+  }
+  60% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes alpha-intro-subtitle {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.alpha-flux-module .animate-alpha-symbol {
+  animation: alpha-intro-symbol 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+  will-change: transform, opacity, filter;
+}
+
+.alpha-flux-module .animate-alpha-sheen {
+  animation: alpha-intro-sheen 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.65s both;
+  will-change: transform, opacity;
+}
+
+.alpha-flux-module .animate-alpha-title {
+  animation: alpha-intro-title 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.85s both;
+  will-change: transform, opacity, clip-path;
+}
+
+.alpha-flux-module .animate-alpha-subtitle {
+  animation: alpha-intro-subtitle 0.55s cubic-bezier(0.16, 1, 0.3, 1) 1.35s both;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .alpha-flux-module .animate-alpha-symbol,
+  .alpha-flux-module .animate-alpha-sheen,
+  .alpha-flux-module .animate-alpha-title,
+  .alpha-flux-module .animate-alpha-subtitle {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    filter: none !important;
+  }
+}
+
+.alpha-flux-module {min-width:0;}
+.alpha-flux-module button:disabled {opacity:.5;cursor:wait;}
+.alpha-flux-portal {font-family:inherit;}
+.alpha-flux-module.alpha-dialog {border:1px solid var(--border);border-radius:24px;padding:0;margin:auto;width:min(680px,calc(100vw - 24px));max-height:92dvh;overflow-y:auto;background:var(--surface);color:var(--text-primary);box-shadow:0 20px 60px rgba(0,0,0,.2);}
+.alpha-flux-module.alpha-dialog::backdrop {background:rgba(15,23,42,.4);backdrop-filter:blur(6px);}

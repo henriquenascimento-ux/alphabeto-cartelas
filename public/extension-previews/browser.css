@@ -1,0 +1,6 @@
+html { scrollbar-color: #aaaeb4 #ededf0; scrollbar-width: thin; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-track { background: #ededf0; }
+*::-webkit-scrollbar-thumb { background: #aaaeb4; border-radius: 8px; border: 2px solid #ededf0; }
+#sample-list, .sample-list { padding-right: 8px; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #d76c27; outline-offset: 2px; }

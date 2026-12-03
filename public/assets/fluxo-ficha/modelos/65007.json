@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stage": "Estilo",
+  "fields": {
+    "reference": "9J-65007",
+    "relatedReference": "",
+    "description": "Bolsa árvore",
+    "section": "Acessórios",
+    "grade": "500",
+    "sizes": "Único",
+    "collection": "Coleção Inverno 27",
+    "suggestedPrice": "89,95",
+    "preCostPrice": "",
+    "finalPrice": "",
+    "coordinate": "Est. Fem. n.42 \"Castelo das fadas\"",
+    "map": "Fevereiro",
+    "fabric": "Sarja Milano",
+    "stylist": "Karen",
+    "designer": "Henrique",
+    "patternMaker": "",
+    "pilotMaker": "",
+    "construction": "-Bolsa em Sarja Milano sublimada de árvore da estampa. Alça de rolotê na cor da árvore.\n-bolsa de mão redonda, sendo a bolsa a copa da árvore. Bolsa será chapada com abertura por botão na parte de\ntrás;\n-ela será como na estampa com textura. Seu tronco será sublimado e bordado aplicado embaixo;\n-os peixinhos e flores que tem na árvore pensei em ser gordinho aplicado em cima como ideia da foto 1.",
+    "artwork": "-Bolsa em Sarja Milano sublimada de árvore da estampa. Alça de rolotê na cor da árvore.\n-bolsa de mão redonda, sendo a bolsa a copa da árvore. Bolsa será chapada com abertura por botão na parte de\ntrás;\n-ela será como na estampa com textura. Seu tronco será sublimado e bordado aplicado embaixo;\n-os peixinhos e flores que tem na árvore pensei em ser gordinho aplicado em cima como ideia da foto 1.",
+    "theme": "Casa/Castelo",
+    "backgroundColor1": "Verde",
+    "backgroundColor2": "",
+    "category": "Bolsa"
+  },
+  "colorParts": [
+    "Bolsa"
+  ],
+  "colors": [
+    {
+      "color": "Cores",
+      "quantity": "100%",
+      "values": [
+        "sublimada de árvore da estampa"
+      ]
+    }
+  ],
+  "drawings": {
+    "layout": "two",
+    "front": "/assets/fluxo-ficha/modelos/65007-p1-im3.jpg",
+    "back": null
+  },
+  "photos": [
+    {
+      "src": "/assets/fluxo-ficha/modelos/65007-p2-im3.jpg",
+      "caption": "Foto 1: Ideia das flores e peixinhos serem gordinhos"
+    },
+    {
+      "src": "/assets/fluxo-ficha/modelos/65007-p2-im4.jpg",
+      "caption": "Foto 2: Árvore da estampa"
+    }
+  ],
+  "materials": [],
+  "measurements": [],
+  "productionNotes": ""
+}

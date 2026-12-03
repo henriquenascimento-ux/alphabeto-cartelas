@@ -1,0 +1,39 @@
+/* This stack owns only the carousel region; the scene and home controls stay intact. */
+#home-palette-stack{width:100%;height:100%;min-width:0;position:relative;isolation:isolate;user-select:none;-webkit-user-select:none}
+.home-stack-viewport{position:relative;width:calc(var(--stack-width)*var(--stack-scale));height:calc(var(--stack-height)*var(--stack-scale));margin:0 auto}
+.home-stack-scene{position:absolute;left:0;top:0;width:var(--stack-width);height:var(--stack-height);transform:scale(var(--stack-scale));transform-origin:top left;perspective:1500px;perspective-origin:var(--orbit-anchor) var(--orbit-anchor-y);transform-style:preserve-3d;touch-action:pan-y;cursor:grab}
+.home-stack-scene[data-dragging="true"]{cursor:grabbing}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-card{position:absolute;left:50%;top:50%;width:335px;max-width:none;display:flex;flex-direction:column;justify-content:space-between;text-align:left;padding:20px;border:1px solid #27272a;border-radius:16px;background:#18181b;color:#f4f4f5;box-shadow:0 14px 28px -12px rgb(0 0 0 / .22),0 2px 5px rgb(0 0 0 / .07)!important;transform-origin:center;backface-visibility:hidden;will-change:transform,opacity;cursor:pointer;line-height:1.5;visibility:hidden;opacity:0}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-card[aria-hidden="true"]{pointer-events:none}
+
+#app-controls[data-page="home"] #home-palette-stack .home-stack-card[aria-hidden="false"]:hover{box-shadow:0 18px 34px -12px rgb(0 0 0 / .3),0 2px 5px rgb(0 0 0 / .08)!important}
+#home-palette-stack .home-stack-card:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.home-stack-arrow{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border:0;border-radius:0;display:grid;place-items:center;z-index:30;background:transparent;color:#171717;cursor:pointer;box-shadow:none}
+.home-stack-arrow.is-prev{left:0}.home-stack-arrow.is-next{right:0}.home-stack-arrow svg{width:14px;height:14px}.home-stack-arrow:disabled{opacity:.4;cursor:default}
+/* The wheel belongs to the main content bounds, outside the scaled factory foreground. */
+#app-controls[data-page="home"] .home-orbit-region{z-index:9;pointer-events:none}
+/* The original foreground stays above the wheel without blocking cards in
+ * the empty part of its full-size positioning canvas. */
+#app-controls[data-page="home"] .home-foreground{pointer-events:none}
+#app-controls[data-page="home"] .home-foreground > *{pointer-events:auto}
+#home-palette-stack .home-stack-card,#home-palette-stack .home-stack-arrow{pointer-events:auto}
+#home-palette-stack .home-stack-scene{pointer-events:none}
+#app-controls[data-page="home"] .home-carousel-section.home-orbit-region{position:absolute;inset:0;width:100%;height:100%;margin:0;overflow:clip}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-arrow{left:var(--orbit-anchor);right:auto;top:var(--orbit-anchor-y);width:38px;height:38px;transform:translate(-50%,-50%);margin:0}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-arrow.is-prev{left:calc(var(--orbit-anchor) - var(--orbit-card-width)/2 - 24px)}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-arrow.is-next{left:calc(100% - 16px);width:32px}
+@media(max-width:767px){#app-controls[data-page="home"] #home-palette-stack .home-stack-arrow{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.home-stack-card,.home-stack-arrow{transition:none!important}}
+
+/* The reference card surface stays dark in both site themes. Secondary cards
+ * keep this opaque surface and receive their animated blur from the orbit. */
+#app-controls[data-page="home"] #home-palette-stack .home-stack-scene .home-stack-card{background:#18181b!important;color:#f4f4f5!important;border-color:#27272a!important}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-card .home-stack-season{background:#0008!important;color:#e4e4e7!important}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-card .home-stack-count{color:#a1a1aa!important}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-card .home-stack-label{background:#0009!important;color:#f4f4f5!important}
+
+/* Bare chevrons; the invisible button area stays comfortable to tap. */
+#app-controls[data-page="home"] #home-palette-stack .home-stack-arrow{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#171717!important;opacity:.65;outline:0}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-arrow:hover,#app-controls[data-page="home"] #home-palette-stack .home-stack-arrow:focus-visible{opacity:1}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-arrow svg{width:14px;height:14px}
+#app-controls[data-page="home"] #home-palette-stack .home-stack-arrow:focus-visible svg{stroke-width:3;filter:drop-shadow(0 0 2px #fff)}
